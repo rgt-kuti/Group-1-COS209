@@ -5,7 +5,8 @@
 ## Product Overview: ## 
 An app in which you are able to reschedule classes at different venues due to unexpected circumstances such as power outages or intense heatwaves. The app should allow you to see what classes are or are not available and should allow easy booking of said classes 
 
-## Problem Statement:## Due to unexpected circumstances, there are times in which you would not be able to host classes such as power outages or the room being to hot, which might lead to classes ultimately being cancelled leading to a loss of knowledge.
+## Problem Statement:##
+Due to unexpected circumstances, there are times in which you would not be able to host classes such as power outages or the room being to hot, which might lead to classes ultimately being cancelled leading to a loss of knowledge.
 Physically room hunting could also be tiresome for both teachers and students alike 
 
 
