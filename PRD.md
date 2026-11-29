@@ -1,53 +1,48 @@
-
-
 ## Product Requirements Document (PRD)
 
 ## Product Name: Campus Shade
-## Product Overview: An App focused on an easy organization and scheduling of online classes when heat is too intense/unbearable for students and teachers alike
 
-## Problem Statement:
-As of the recent month, there has been a lot of complaints concerning the heatwave and the intensity of it, causing noticeable skin damage overtime and encouraging absurd and unsustainable  spending on campus transport just to avoid it .1000 naira a day on transport  is unsustainable
-When paired with recent outages,  Most students also find it hard to learn under such conditions 
+## Product Overview: An app in which you are able to reschedule classes at different venues due to unexpected circumstances such as power outages or intense heatwaves. The app should allow you to see what classes are or are not available and should allow easy booking of said classes 
 
-## BASED ON STUDENT RESPONSES TO A SURVEY,
-Heat is felt the most at 12pm to 2pm times with a rating of 4 out of 5 meaning there is an intense UV peak that would most likely still be in effect at later times of the day (3 to 4:30)
-My Original solution to this was online classes being held at the hostel, however, the students stated via the survey that there is a high percentage of students that struggle with attentiveness 
-My modified solution would be to have students attend online classes in their hostels respective hall as they'd be forced to be in a more formal environment compared to their rooms
-Another problem that could arise is the keeping of attendance
-My solution to this would be having attendance taken personally by the lecturer, with them calling each persons name respectively and each person responding when called
+## Problem Statement: Due to unexpected circumstances, there are times in which you would not be able to host classes such as power outages or the room being to hot, which might lead to classes ultimately being cancelled leading to a loss of knowledge.
+Physically room hunting could also be tiresome for both teachers and students alike 
+
+
+## BASED ON STUDENT RESPONSES TO A SURVEY:
+Class venues are often changed mainly because of Heat or power outages
+Classes are often cancelled as some teachers would not want to go through the stress of physically room hunting 
+Students have said they feel their learning is being hindered by class cancellations due to these issues
 
 ## USER PREFERENCES:
+Students would be able to pick what year they are in and  their subjects. The student would receive class updates based on what classes he/she picks
 
-A written response from a student said they would want to be able to receive a notification a times when the heatwave is present (38 degrees Celsius and above)
+Teachers should be able to easily schedule, reschedule and release class venues with little to no issues while also being able to communicate if a class would be hosted online or not
 
-And as for teachers, they wish to be able to verify attendance via the hostel hall and to be able to send out notifications when they schedule classes to their students 
-
-## Proposed Solution:
-Have Online Classes at times where heat is unbearable (12pm to 3pm) or when heat is above 38 degrees as to minimize UV intake as much as possible
-How to identify those times :
-Use a weather tracking app to let both teachers and students know if the current UV is too high or not 
-
-## Products targets:
+## PROPOSED SOLUTION:
+Have a way to find new class venues easy without the stress of room hunting and a way to help late students find the new venue easily
+To do this, Our group feels like an app that uses a digital map of each department to map out each room and if it is available
+We wish to adopt a system that would have each teacher 
+## PRODUCT TARGETS:
+Staff and Lecturers of Babcock
 Students of Babcock
-Lecturers and Staff of Babcock
-
 ## MVP FEATURES:
-Able to gather Information about the current weather and its UV intensity
-Registration
-Be Able to organize online meetings for other classes at the time the normal class would have hosted via google meet links
-Teacher to student Communication
-Close venue allocation
+Able to view and book free classes with ease
+Able to "Release" a Class space if a class would not be hosting anymore
+Alert students when a class venue is changed ahead of time 	
+Teachers are able to communicate if a class would be online or offline
 
-## EXCLUDED FROM FIRST RELEASE :
-Notifications from students and teachers 
-Ability to schedule classes at later times
 
+## EXCLUDED FROM FIRST RELEASE:
+In depth registration for students
+Class Grouping
+Accurate location finding in order to automatically find the closest room available for use
 
 ## Success Metrics:
-Active Online Meeting Organization via the app when UV rays are too intense
-Easy Communication or Notification between students
-Percentage of Online meetings happening via the app when UV rays are too intense compared to classes still holding normally should pass 30%
-Use of Campus transportation should fall during active hours 
+
+## Response survey (2 months after initial release) showing a positive rating from users
+Ease of  access for a new student/teacher
+Effective Student to teacher communication
+Able to organize online meetings for other classes at the time normal classes would have hosted if no rooms are available
 
 
 
